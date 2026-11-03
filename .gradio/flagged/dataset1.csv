@@ -1,0 +1,9 @@
+בקשה בשפה טבעית (לדוגמה: צור תיקייה בשם projects),פקודת CLI לטרמינל,timestamp
+אני רוצה ליצור תיקייה חדשה בשם my,mkdir my,2026-11-02 02:11:44.212448
+צור תיקייה בשם projects,,2026-11-02 18:08:00.868941
+צור תיקייה בשם projects,,2026-11-02 18:08:02.948630
+,,2026-11-02 18:17:52.456255
+מחק את הקובץ test.txt,,2026-11-02 18:56:55.644534
+הצג את כל הקבצים בתיקייה הנוכחית,"שגיאה בתקשורת עם ה-AI: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",2026-11-02 19:08:45.910176
+נקה את מסך הטרמינל,,2026-11-02 19:44:01.333442
+"צור תיקייה בשם my_app, היכנס אליה וצור שם קובץ בשם index.html","שגיאה בתקשורת עם ה-AI: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",2026-11-03 17:24:53.128165
